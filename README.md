@@ -13,7 +13,11 @@ but you will have to compile everything yourself and make sure have javaFX insta
 
 ## Demo
 
-▶️ [Watch the demo: starting the server and connecting two players with Gradle](docs/gradle-demo.mp4)
+
+
+https://github.com/user-attachments/assets/864ab59a-4919-4d98-9119-95e8d36c1be3
+
+
 
 ## How to play
 

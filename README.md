@@ -8,6 +8,13 @@ A two-player online battleship game with attack cards, written in Java with a Ja
 
 That's all. You don't need to install JavaFX or Gradle: the included Gradle wrapper downloads both the first time you run it.
 
+`if for any reason you want to just run the files without gradle all the java files are included in src/main/java/
+but you will have to compile everything yourself and make sure have javaFX installled`
+
+## Demo
+
+▶️ [Watch the demo: starting the server and connecting two players with Gradle](docs/gradle-demo.mp4)
+
 ## How to play
 
 **1. Start the server** (one player, or a separate machine):
